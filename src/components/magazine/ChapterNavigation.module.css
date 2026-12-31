@@ -1,0 +1,91 @@
+.nav {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 0.85rem clamp(0.85rem, 3vw, 2rem) calc(0.85rem + env(safe-area-inset-bottom, 0px));
+  background-color: var(--surface-emerald-chrome);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(166, 197, 139, 0.2);
+}
+
+.inner {
+  width: 100%;
+  max-width: var(--content-max-width);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.stepBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 2.7rem;
+  padding: 0.55rem 1.15rem;
+  border-radius: 999px;
+  border: 1px solid rgba(214, 199, 157, 0.3);
+  background-color: rgba(23, 42, 28, 0.72);
+  color: var(--color-starlight-ivory);
+  font-family: var(--font-typewriter);
+  font-size: var(--text-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition:
+    background-color var(--duration-fast) var(--ease-editorial),
+    border-color var(--duration-fast) var(--ease-editorial),
+    color var(--duration-fast) var(--ease-editorial);
+}
+
+.stepBtn:hover:not(:disabled) {
+  background-color: var(--color-starlight-ivory);
+  border-color: var(--color-golden-glow);
+  color: var(--color-midnight-green);
+}
+
+.stepBtn:disabled {
+  opacity: 0.34;
+  cursor: not-allowed;
+}
+
+.centerLabel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-width: 0;
+  gap: 0.1rem;
+}
+
+.chapterNum {
+  font-family: var(--font-typewriter);
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-antique-gold);
+}
+
+.chapterTitle {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 2.4vw, 1.25rem);
+  font-style: italic;
+  color: var(--color-starlight-ivory);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+@media (max-width: 520px) {
+  .stepBtn {
+    padding: 0.5rem 0.85rem;
+    font-size: 0.68rem;
+  }
+
+  .chapterTitle {
+    display: none;
+  }
+}

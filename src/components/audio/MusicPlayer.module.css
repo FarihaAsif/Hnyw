@@ -1,0 +1,282 @@
+.bar {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 0.45rem clamp(0.85rem, 3vw, 2rem);
+  background: linear-gradient(
+    90deg,
+    rgba(5, 24, 14, 0.92) 0%,
+    rgba(9, 36, 21, 0.92) 50%,
+    rgba(5, 24, 14, 0.92) 100%
+  );
+  border-top: 1px solid rgba(166, 197, 139, 0.18);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.inner {
+  width: 100%;
+  max-width: var(--content-max-width);
+  display: flex;
+  align-items: center;
+  gap: clamp(0.55rem, 2vw, 1rem);
+  min-width: 0;
+}
+
+/* Vinyl / Celestial Disc */
+.discWrap {
+  position: relative;
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at center, #641f27 0 22%, #f5d77b 23% 27%, #0b2c1a 28% 58%, #174d2b 59% 62%, #092e1b 63% 100%);
+  border: 1px solid rgba(245, 215, 123, 0.45);
+  box-shadow: 0 0 12px rgba(245, 215, 123, 0.16);
+  display: grid;
+  place-items: center;
+}
+
+.discSpinning {
+  animation: spinDisc 9s linear infinite;
+}
+
+.discStar {
+  color: var(--color-golden-glow);
+  pointer-events: none;
+}
+
+.playBtn,
+.muteBtn {
+  width: 2.35rem;
+  height: 2.35rem;
+  flex-shrink: 0;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(214, 199, 157, 0.34);
+  background-color: rgba(23, 77, 43, 0.56);
+  color: var(--color-starlight-ivory);
+  transition:
+    background-color var(--duration-fast) var(--ease-editorial),
+    border-color var(--duration-fast) var(--ease-editorial),
+    color var(--duration-fast) var(--ease-editorial),
+    transform var(--duration-fast) var(--ease-editorial);
+}
+
+.playBtn {
+  background-color: var(--color-starlight-ivory);
+  border-color: var(--color-golden-glow);
+  color: var(--color-midnight-green);
+}
+
+.playBtn:hover:not(:disabled) {
+  background-color: var(--color-golden-glow);
+  transform: scale(1.04);
+}
+
+.muteBtn:hover:not(:disabled) {
+  background-color: rgba(36, 90, 53, 0.85);
+  border-color: var(--color-golden-glow);
+}
+
+.playBtn:disabled,
+.muteBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.trackMeta {
+  display: flex;
+  flex-direction: column;
+  min-width: 5.5rem;
+  flex-shrink: 0;
+}
+
+.trackTitle {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-starlight-ivory);
+  line-height: 1.05;
+  white-space: nowrap;
+}
+
+.trackStatus {
+  font-family: var(--font-typewriter);
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-sage);
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.statusError {
+  color: #e9a3a8;
+}
+
+/* Progress / Seek Area */
+.progressArea {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.time {
+  font-family: var(--font-typewriter);
+  font-size: 0.65rem;
+  letter-spacing: 0.06em;
+  color: var(--color-antique-gold);
+  font-variant-numeric: lining-nums tabular-nums;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 1.5rem;
+  background: transparent;
+  cursor: pointer;
+  margin: 0;
+}
+
+.range:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.range::-webkit-slider-runnable-track {
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(
+    to right,
+    var(--color-golden-glow) 0%,
+    var(--color-golden-glow) var(--range-progress, 0%),
+    rgba(214, 199, 157, 0.24) var(--range-progress, 0%),
+    rgba(214, 199, 157, 0.24) 100%
+  );
+}
+
+.range::-moz-range-track {
+  height: 3px;
+  border-radius: 999px;
+  background: rgba(214, 199, 157, 0.24);
+}
+
+.range::-moz-range-progress {
+  height: 3px;
+  border-radius: 999px;
+  background: var(--color-golden-glow);
+}
+
+.range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 11px;
+  height: 11px;
+  margin-top: -4px;
+  border-radius: 50%;
+  background: var(--color-starlight-ivory);
+  border: 1px solid var(--color-midnight-green);
+  box-shadow: 0 0 8px rgba(245, 215, 123, 0.65);
+  transition: transform 120ms ease;
+}
+
+.range:hover:not(:disabled)::-webkit-slider-thumb {
+  transform: scale(1.22);
+}
+
+.range::-moz-range-thumb {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--color-starlight-ivory);
+  border: 1px solid var(--color-midnight-green);
+  box-shadow: 0 0 8px rgba(245, 215, 123, 0.65);
+}
+
+/* Volume Area (desktop/tablet) */
+.volumeArea {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.volumeRange {
+  width: 4.75rem;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@keyframes spinDisc {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 720px) {
+  .volumeRange {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .discWrap {
+    display: none;
+  }
+
+  .trackMeta {
+    min-width: 0;
+  }
+
+  .trackTitle {
+    font-size: 0.92rem;
+  }
+
+  .durationDesktop {
+    display: none;
+  }
+
+  .playBtn,
+  .muteBtn {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+}
+
+@media (max-width: 390px) {
+  .time {
+    font-size: 0.6rem;
+  }
+
+  .inner {
+    gap: 0.4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .discSpinning {
+    animation: none;
+  }
+}

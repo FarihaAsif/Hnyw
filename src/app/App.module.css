@@ -1,0 +1,7 @@
+.app {
+  position: relative;
+  min-height: 100svh;
+  width: 100%;
+  overflow-x: clip;
+  background-color: var(--color-midnight-green);
+}

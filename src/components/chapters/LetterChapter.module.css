@@ -1,0 +1,210 @@
+.section {
+  width: 100%;
+  max-width: 48rem;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.envelope {
+  width: 100%;
+  max-width: 34rem;
+  padding: clamp(2.25rem, 5vw, 3.5rem) clamp(1.5rem, 4vw, 2.5rem);
+  background: linear-gradient(160deg, #e8ded0 0%, #ddd0be 100%);
+  color: var(--color-forest-shadow);
+  border: 1px solid rgba(53, 20, 22, 0.22);
+  border-radius: var(--radius-md);
+  box-shadow:
+    0 18px 46px rgba(4, 18, 10, 0.62),
+    0 0 32px rgba(158, 214, 163, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-5);
+}
+
+.envelopeTitle {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.5vw, 2.65rem);
+  color: var(--color-forest-shadow);
+}
+
+.sealBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.85rem 1.7rem;
+  min-height: 2.9rem;
+  border-radius: 999px;
+  background-color: var(--color-burgundy);
+  color: var(--color-starlight-ivory);
+  border: 1px solid rgba(214, 199, 157, 0.35);
+  font-family: var(--font-typewriter);
+  font-size: var(--text-xs);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  box-shadow: 0 8px 22px rgba(53, 20, 22, 0.32);
+  transition:
+    background-color var(--duration-fast) var(--ease-editorial),
+    transform var(--duration-fast) var(--ease-editorial);
+}
+
+.sealBtn:hover {
+  background-color: var(--color-deep-wine);
+  transform: translateY(-1px);
+}
+
+.paper {
+  position: relative;
+  width: 100%;
+  padding: clamp(1.75rem, 5.2vw, 3.5rem);
+  overflow: hidden;
+  /* Layered aged pale sage-green & antique ivory parchment with soft cloudy aging */
+  background:
+    /* Subtle center reading clarity veil */
+    radial-gradient(ellipse 76% 80% at 50% 48%, rgba(242, 238, 224, 0.48) 0%, transparent 72%),
+    /* Irregular cloudy foxing & pale-sage weathering patches */
+    radial-gradient(ellipse 52% 38% at 14% 12%, rgba(158, 173, 140, 0.34) 0%, transparent 70%),
+    radial-gradient(ellipse 46% 42% at 88% 18%, rgba(182, 166, 134, 0.28) 0%, transparent 68%),
+    radial-gradient(ellipse 56% 36% at 82% 88%, rgba(142, 160, 128, 0.32) 0%, transparent 70%),
+    radial-gradient(ellipse 48% 40% at 12% 84%, rgba(176, 158, 126, 0.3) 0%, transparent 68%),
+    radial-gradient(ellipse 64% 48% at 48% 66%, rgba(168, 180, 150, 0.2) 0%, transparent 74%),
+    linear-gradient(158deg, #e5e4d2 0%, #dbdcca 34%, #e8e1ce 68%, #d7d9c6 100%);
+  color: #162519;
+  border: 1px solid rgba(72, 82, 62, 0.32);
+  border-top: 4px solid var(--color-burgundy);
+  border-radius: var(--radius-sm);
+  box-shadow:
+    inset 0 0 48px rgba(96, 108, 82, 0.24),
+    inset 0 0 12px rgba(72, 58, 38, 0.14),
+    0 22px 52px rgba(4, 18, 10, 0.65),
+    0 0 36px rgba(158, 214, 163, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+/* Fibrous antique paper grain & faint ink speckles (inline SVG noise, zero external assets) */
+.paper::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.14;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0.25'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='0.65'/%3E%3C/svg%3E");
+  background-size: 220px 220px;
+}
+
+/* Faint overlapping abstract cursive manuscript impressions (illegible, non-competing) */
+.paper::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.58;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='280' viewBox='0 0 360 280' fill='none'%3E%3Cg stroke='%23505c46' stroke-linecap='round' stroke-linejoin='round' opacity='0.14'%3E%3Cpath d='M-10 34 C14 14, 24 44, 42 28 C58 14, 62 42, 82 26 C96 14, 108 38, 128 24 C144 12, 152 40, 174 26 C192 14, 206 36, 224 22 C240 10, 254 42, 276 28 C294 16, 310 38, 332 24 C346 16, 356 32, 370 28' stroke-width='1.05'/%3E%3Cpath d='M6 52 C18 32, 36 62, 54 44 C70 28, 78 58, 96 42 C110 30, 122 54, 146 42 C164 32, 176 58, 198 44 C216 32, 232 56, 252 40 C268 28, 280 54, 304 42 C320 34, 338 52, 358 44' stroke-width='0.9'/%3E%3Cpath d='M-6 96 C12 72, 28 110, 46 88 C62 68, 74 102, 96 84 C112 72, 124 108, 148 88 C166 72, 184 104, 204 88 C222 74, 238 102, 258 84 C276 68, 290 106, 314 86 C332 72, 348 98, 366 86' stroke-width='0.85'/%3E%3Cpath d='M12 132 C28 108, 46 146, 66 124 C84 104, 96 140, 118 122 C136 108, 152 138, 172 120 C190 104, 204 142, 228 124 C246 110, 260 138, 284 122 C302 110, 318 140, 342 122' stroke-width='1.0'/%3E%3Cpath d='M-8 178 C16 154, 32 190, 52 170 C68 154, 82 186, 102 168 C122 150, 134 188, 156 168 C176 150, 192 182, 214 166 C234 150, 248 186, 270 166 C288 150, 304 184, 328 168 C344 156, 356 178, 370 172' stroke-width='0.9'/%3E%3Cpath d='M8 224 C26 200, 44 236, 64 214 C82 194, 94 230, 116 212 C134 198, 148 228, 170 212 C188 198, 206 232, 228 214 C246 198, 262 228, 286 212 C304 200, 322 230, 346 214' stroke-width='0.95'/%3E%3Cpath d='M-12 260 C10 238, 28 272, 48 252 C68 232, 82 268, 106 248 C126 232, 140 264, 162 248 C182 232, 198 268, 222 248 C240 232, 256 264, 280 246 C298 234, 318 266, 344 248' stroke-width='0.85'/%3E%3C/g%3E%3Cg stroke='%236c5f47' stroke-linecap='round' opacity='0.1'%3E%3Cpath d='M18 68 C48 44, 72 86, 108 62 C136 44, 162 82, 194 64 C224 48, 248 80, 282 58 C312 38, 336 74, 364 62' stroke-width='0.75'/%3E%3Cpath d='M-4 152 C28 128, 56 172, 92 146 C122 124, 148 168, 186 144 C216 126, 244 166, 280 144 C310 126, 338 160, 368 148' stroke-width='0.75'/%3E%3Cpath d='M10 242 C42 216, 70 258, 108 236 C138 218, 166 254, 202 234 C236 216, 268 252, 304 232 C328 218, 348 244, 370 238' stroke-width='0.7'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 360px 280px;
+  /* Softly fade manuscript impressions slightly in the central reading zone */
+  mask-image: radial-gradient(
+    ellipse 96% 96% at 50% 50%,
+    rgba(0, 0, 0, 0.34) 0%,
+    rgba(0, 0, 0, 0.72) 58%,
+    rgba(0, 0, 0, 1) 100%
+  );
+  -webkit-mask-image: radial-gradient(
+    ellipse 96% 96% at 50% 50%,
+    rgba(0, 0, 0, 0.34) 0%,
+    rgba(0, 0, 0, 0.72) 58%,
+    rgba(0, 0, 0, 1) 100%
+  );
+}
+
+.paperTop,
+.body,
+.signOff {
+  position: relative;
+  z-index: 1;
+}
+
+.paperTop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  border-bottom: 1px solid rgba(23, 42, 28, 0.14);
+  padding-bottom: var(--space-3);
+}
+
+.foldBtn {
+  font-family: var(--font-typewriter);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-deep-emerald);
+  border-bottom: 1px solid rgba(23, 77, 43, 0.4);
+  padding: 0.2rem 0.1rem;
+  min-height: 2rem;
+  transition: color var(--duration-fast) var(--ease-editorial);
+}
+
+.foldBtn:hover {
+  color: var(--color-burgundy);
+  border-color: var(--color-burgundy);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.openingLine {
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 3.4vw, 2.15rem);
+  font-style: italic;
+  color: var(--color-forest-shadow);
+  line-height: 1.25;
+}
+
+.paragraph {
+  font-family: var(--font-body);
+  font-size: clamp(0.95rem, 0.9rem + 0.22vw, 1.05rem);
+  line-height: 1.82;
+  color: var(--color-forest-shadow);
+  max-width: 65ch;
+  overflow-wrap: break-word;
+}
+
+.signOff {
+  margin-top: var(--space-3);
+  padding-top: var(--space-3);
+  border-top: 1px solid rgba(23, 42, 28, 0.12);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.signature {
+  font-family: var(--font-script);
+  font-size: clamp(2.15rem, 4.6vw, 2.95rem);
+  color: var(--color-burgundy);
+  line-height: 1.08;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

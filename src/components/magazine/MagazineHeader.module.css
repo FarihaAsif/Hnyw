@@ -1,0 +1,107 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-overlay);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 0.75rem clamp(0.85rem, 3vw, 2rem);
+  background-color: var(--surface-emerald-chrome);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(166, 197, 139, 0.22);
+}
+
+.inner {
+  width: 100%;
+  max-width: var(--content-max-width);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.brandBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.35rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--color-starlight-ivory);
+  transition: color var(--duration-fast) var(--ease-editorial);
+  white-space: nowrap;
+}
+
+.brandBtn:hover:not(:disabled) {
+  color: var(--color-golden-glow);
+}
+
+.brandBtn:disabled {
+  cursor: default;
+}
+
+.star {
+  color: var(--color-golden-glow);
+  flex-shrink: 0;
+}
+
+.navBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.35rem;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid rgba(214, 199, 157, 0.28);
+  background-color: rgba(23, 42, 28, 0.7);
+  font-family: var(--font-typewriter);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-starlight-ivory);
+  white-space: nowrap;
+  transition:
+    border-color var(--duration-fast) var(--ease-editorial),
+    background-color var(--duration-fast) var(--ease-editorial),
+    color var(--duration-fast) var(--ease-editorial);
+}
+
+.navBtn:hover {
+  border-color: var(--color-golden-glow);
+  background-color: rgba(36, 90, 53, 0.75);
+}
+
+.brandText {
+  display: inline;
+}
+
+.labelText {
+  display: inline;
+}
+
+@media (max-width: 680px) {
+  .brandText {
+    display: none;
+  }
+
+  .navBtn {
+    padding: 0.4rem 0.65rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .replayLabel {
+    display: none;
+  }
+}

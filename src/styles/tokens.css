@@ -1,0 +1,107 @@
+/* ==========================================================================
+   A Little Universe for Zuv — Design Tokens
+   Emerald-led celestial palette with vintage editorial accents.
+   Burgundy / wine tones are selective accents only.
+   ========================================================================== */
+
+:root {
+  /* Core Emerald & Celestial Palette */
+  --color-abyss-emerald: #04190f;
+  --color-deep-canopy: #062114;
+  --color-midnight-green: #092E1B;
+  --color-deep-emerald: #174D2B;
+  --color-forest-green: #245A35;
+  --color-moss: #4F8249;
+  --color-sage: #A6C58B;
+  --color-pale-sage: #D9E8C2;
+  --color-lantern-mint: #9ED6A3;
+  --color-lantern-core: #E6F5CC;
+  --color-starlight-ivory: #F4EACB;
+  --color-golden-glow: #F5D77B;
+  --color-forest-shadow: #172A1C;
+
+  /* Selective Accent Palette */
+  --color-deep-wine: #351416;
+  --color-burgundy: #641F27;
+  --color-muted-rose: #853D43;
+  --color-antique-gold: #D6C79D;
+  --color-warm-paper: #E8DED0;
+
+  /* Semantic Aliases */
+  --bg-primary: var(--color-midnight-green);
+  --bg-surface: var(--color-deep-emerald);
+  --bg-surface-elevated: var(--color-forest-green);
+  --bg-paper: var(--color-warm-paper);
+  --bg-shadow: var(--color-forest-shadow);
+  --surface-emerald-glass: rgba(7, 30, 19, 0.78);
+  --surface-emerald-chrome: rgba(5, 24, 14, 0.84);
+  --glow-lantern: rgba(158, 214, 163, 0.22);
+  --border-lantern: rgba(166, 197, 139, 0.34);
+
+  --text-primary: var(--color-starlight-ivory);
+  --text-secondary: var(--color-sage);
+  --text-muted: var(--color-pale-sage);
+  --text-on-paper: var(--color-forest-shadow);
+  --text-accent: var(--color-golden-glow);
+
+  --border-subtle: rgba(214, 199, 157, 0.24);
+  --border-editorial: rgba(244, 234, 203, 0.32);
+  --focus-ring: var(--color-golden-glow);
+
+  /* Typography Families */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-script: 'Allura', 'Cormorant Garamond', cursive;
+  --font-body: 'Libre Baskerville', Georgia, serif;
+  --font-typewriter: 'Special Elite', 'Courier New', monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+  --text-sm: clamp(0.875rem, 0.84rem + 0.18vw, 0.9375rem);
+  --text-base: clamp(0.9688rem, 0.92rem + 0.25vw, 1.0625rem);
+  --text-lg: clamp(1.125rem, 1.02rem + 0.45vw, 1.375rem);
+  --text-xl: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);
+  --text-2xl: clamp(2.125rem, 1.5rem + 2.6vw, 3.75rem);
+  --text-display: clamp(2.75rem, 1.8rem + 4vw, 5.25rem);
+
+  /* Line Heights */
+  --leading-tight: 1.08;
+  --leading-snug: 1.25;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.75;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  /* Layout */
+  --content-max-width: 72rem;
+  --reading-max-width: 42rem;
+
+  /* Radii & Shadows */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --shadow-soft: 0 8px 30px rgba(9, 46, 27, 0.45);
+  --shadow-paper: 0 12px 36px rgba(23, 42, 28, 0.5);
+
+  /* Transitions */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 600ms;
+
+  /* Z-Index Layers */
+  --z-base: 0;
+  --z-content: 10;
+  --z-overlay: 40;
+  --z-modal: 60;
+}

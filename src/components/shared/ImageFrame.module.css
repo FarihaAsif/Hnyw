@@ -1,0 +1,90 @@
+.frame {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 0.6rem 0.6rem 0.85rem;
+  background-color: var(--color-warm-paper);
+  border: 1px solid rgba(23, 42, 28, 0.16);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-paper);
+  color: var(--color-forest-shadow);
+  width: 100%;
+}
+
+.media {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 1px;
+  background-color: #133522;
+}
+
+.portrait {
+  aspect-ratio: 3 / 4;
+}
+
+.landscape {
+  aspect-ratio: 4 / 3;
+}
+
+.square {
+  aspect-ratio: 1 / 1;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: var(--space-4);
+  text-align: center;
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      rgba(214, 199, 157, 0.06) 0,
+      rgba(214, 199, 157, 0.06) 10px,
+      transparent 10px,
+      transparent 20px
+    ),
+    radial-gradient(circle at 50% 35%, rgba(79, 130, 73, 0.34), #0c2c1b 82%);
+  color: var(--color-starlight-ivory);
+  border: 1px dashed rgba(214, 199, 157, 0.38);
+}
+
+.placeholderIcon {
+  color: var(--color-antique-gold);
+  opacity: 0.85;
+}
+
+.token {
+  font-family: var(--font-typewriter);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--color-golden-glow);
+  word-break: break-word;
+}
+
+.slotLabel {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-style: italic;
+  color: rgba(217, 232, 194, 0.86);
+}
+
+.caption {
+  font-family: var(--font-typewriter);
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  color: var(--color-forest-shadow);
+  text-align: center;
+  line-height: 1.4;
+}

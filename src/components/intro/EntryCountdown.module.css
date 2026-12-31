@@ -1,0 +1,151 @@
+.screen {
+  position: relative;
+  z-index: var(--z-content);
+  min-height: 100svh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(1.25rem, 4vw, 2.5rem) clamp(1rem, 4vw, 2rem);
+}
+
+.topBar {
+  width: 100%;
+  max-width: var(--content-max-width);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.backButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.95rem;
+  min-height: 2.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background-color: rgba(23, 42, 28, 0.62);
+  font-family: var(--font-typewriter);
+  font-size: var(--text-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-pale-sage);
+  transition:
+    border-color var(--duration-fast) var(--ease-editorial),
+    color var(--duration-fast) var(--ease-editorial),
+    background-color var(--duration-fast) var(--ease-editorial);
+}
+
+.backButton:hover {
+  border-color: var(--color-golden-glow);
+  color: var(--color-starlight-ivory);
+  background-color: rgba(36, 90, 53, 0.58);
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: clamp(1rem, 3vw, 1.75rem);
+  padding-block: var(--space-8);
+}
+
+.eyebrow {
+  font-family: var(--font-typewriter);
+  font-size: var(--text-xs);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-sage);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.ring {
+  position: relative;
+  width: clamp(11rem, 34vw, 16rem);
+  height: clamp(11rem, 34vw, 16rem);
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid rgba(166, 197, 139, 0.36);
+  background: radial-gradient(
+    circle,
+    rgba(230, 245, 204, 0.14) 0%,
+    rgba(158, 214, 163, 0.08) 42%,
+    rgba(7, 30, 19, 0.42) 66%,
+    transparent 76%
+  );
+  box-shadow:
+    0 0 60px rgba(158, 214, 163, 0.2),
+    inset 0 0 32px rgba(245, 215, 123, 0.1);
+}
+
+.numeral {
+  font-family: var(--font-display);
+  font-size: clamp(5rem, 17vw, 8.75rem);
+  font-weight: 500;
+  line-height: 1;
+  color: var(--color-starlight-ivory);
+  font-variant-numeric: lining-nums tabular-nums;
+  text-shadow: 0 0 32px rgba(245, 215, 123, 0.45);
+}
+
+.message {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-style: italic;
+  color: var(--color-pale-sage);
+  max-width: 32ch;
+}
+
+.progressTrack {
+  width: min(16rem, 72vw);
+  height: 2px;
+  background-color: rgba(214, 199, 157, 0.22);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-sage), var(--color-golden-glow));
+  transform-origin: left center;
+}
+
+.skipButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.4rem;
+  min-height: 2.75rem;
+  border-radius: 999px;
+  border: 1px solid rgba(214, 199, 157, 0.35);
+  background-color: rgba(23, 42, 28, 0.65);
+  font-family: var(--font-typewriter);
+  font-size: var(--text-xs);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-starlight-ivory);
+  transition:
+    background-color var(--duration-fast) var(--ease-editorial),
+    border-color var(--duration-fast) var(--ease-editorial),
+    color var(--duration-fast) var(--ease-editorial);
+}
+
+.skipButton:hover {
+  background-color: var(--color-starlight-ivory);
+  border-color: var(--color-golden-glow);
+  color: var(--color-midnight-green);
+}
+
+.footer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}

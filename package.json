@@ -1,0 +1,36 @@
+{
+  "name": "a-little-universe-for-zuv",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Personal, interactive New Year's digital magazine for Zuv",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FarihaAsif/Hnyw.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/FarihaAsif/Hnyw/issues"
+  },
+  "homepage": "https://github.com/FarihaAsif/Hnyw#readme",
+  "dependencies": {
+    "lucide-react": "^1.96.0",
+    "motion": "^15.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

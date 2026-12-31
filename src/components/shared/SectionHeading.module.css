@@ -1,0 +1,48 @@
+.heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-2);
+  margin-bottom: clamp(1.35rem, 4vw, 2.25rem);
+}
+
+.left {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.eyebrow {
+  font-family: var(--font-typewriter);
+  font-size: var(--text-xs);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-sage);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5.2vw, 3.35rem);
+  font-weight: 500;
+  line-height: 1.04;
+  color: var(--color-starlight-ivory);
+}
+
+.script {
+  font-family: var(--font-script);
+  font-size: clamp(1.5rem, 3.5vw, 2.15rem);
+  color: var(--color-golden-glow);
+  line-height: 1.1;
+}
+
+.intro {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+  color: rgba(217, 232, 194, 0.88);
+  max-width: 52ch;
+  text-wrap: balance;
+}
